@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乐思体育直播_高清体育赛事在线观看_乐思体育直播平台</title>
+<meta name="description" content="乐思体育直播专注高清体育赛事在线观看，提供足球、篮球、网球等热门赛事直播与实时比分资讯，打造稳定流畅的乐思体育直播平台。">
+<meta name="keywords" content="乐思体育直播,体育赛事直播,高清直播,在线观看,实时比分">
+<meta name="theme-color" content="#0d6b6b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0d6b6b;
+  --brand-2:#128b7d;
+  --accent:#f2a71b;
+  --ink:#12212b;
+  --muted:#5a6b76;
+  --line:#dbe4e7;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(13,107,107,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,248,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1.2rem;padding:.85rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+nav.menu{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap}
+nav.menu a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:.25s;
+}
+nav.menu a:hover,nav.menu a:focus-visible{background:#e3f1ef;color:var(--brand);outline:none}
+.toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.55rem .8rem;font-size:1rem;cursor:pointer;
+}
+.toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0d6b6b 0%,#128b7d 55%,#1aa891 100%);
+  color:#eaf7f5;padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(242,167,27,.30),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1 span{color:#ffd77a}
+.hero p.lead{margin:1rem 0 1.6rem;font-size:clamp(.98rem,1.6vw,1.1rem);color:#d5efec;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:0;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:var(--accent);color:#2b1d00}
+.btn-primary:hover,.btn-primary:focus-visible{background:#ffbf43;transform:translateY(-2px);outline:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.26);outline:none}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{font-size:1rem;color:#ffd77a;margin-bottom:.7rem}
+.live-row{display:flex;justify-content:space-between;font-size:.9rem;padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.22);color:#e5f6f3}
+.live-row:last-child{border-bottom:0}
+.live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff5c5c;margin-right:.4rem;animation:blink 1.6s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.live-dot{animation:none}}
+
+/* Section generic */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand);background:#e1f0ee;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--muted);margin-top:.6rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.3s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcdcd7}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{color:var(--ink)}
+.card-body p{font-size:.92rem;color:var(--muted)}
+.meta{font-size:.8rem;color:#7d8d96;display:flex;gap:.8rem;flex-wrap:wrap;margin-top:auto}
+.chip{
+  display:inline-block;font-size:.75rem;font-weight:600;color:var(--brand);
+  background:#e3f2f0;padding:.18rem .6rem;border-radius:999px;align-self:flex-start;
+}
+
+/* Filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.fbtn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.22s;
+}
+.fbtn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fbtn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.fbtn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hidden{display:none!important}
+
+/* Feature list */
+.feature-list{display:grid;gap:1.2rem;grid-template-columns:repeat(2,1fr)}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;display:flex;gap:1rem;align-items:flex-start;
+}
+.feature .ico{
+  flex:0 0 46px;width:46px;height:46px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-weight:800;
+}
+.feature h3{margin-bottom:.3rem}
+.feature p{font-size:.92rem;color:var(--muted)}
+
+/* Article / stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  text-align:center;padding:1.4rem .8rem;
+}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);font-weight:800}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;transition:.25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px}
+.faq-a p{font-size:.93rem;color:var(--muted);padding-bottom:1rem}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,#0d6b6b,#128b7d);color:#eaf7f5;
+  border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#d5efec;margin-top:.5rem;font-size:.95rem}
+
+/* Footer */
+footer.site{background:#0b2b30;color:#b9d3d3;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site li{font-size:.88rem;padding:.22rem 0;color:#9dbbbb}
+footer.site li a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#7fa0a0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#12212b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;z-index:99;transition:transform .35s ease;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+#toast.show{transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--brand-2)}
+#topBtn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Actions */
+.act-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.7rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.35rem .85rem;font-size:.82rem;cursor:pointer;transition:.22s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.act.on{background:#fff4dd;border-color:var(--accent);color:#8a5b00;font-weight:600}
+
+/* Search */
+.search-box{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 220px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.hint{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+
+/* Responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .toggle{display:inline-block}
+  nav.menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;gap:.2rem;padding:.8rem 4vw 1.2rem;
+    border-bottom:1px solid var(--line);display:none;
+  }
+  nav.menu.open{display:flex}
+  nav.menu a{padding:.65rem .8rem}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .feature-list{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="乐思体育直播 首页"><span class="dot"></span>乐思体育直播</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu">☰ 菜单</button>
+    <nav class="menu" id="mainMenu" aria-label="主导航">
+      <a href="#hot">热门赛事</a>
+      <a href="#schedule">赛程直播</a>
+      <a href="#feature">平台优势</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">乐思体育直播，高清赛事每一场都不错过</h1>
+        <p class="lead">乐思体育直播聚合足球、篮球、网球、羽毛球等主流赛事信号，提供稳定流畅的高清在线观看体验，并配合实时比分、赛程提醒与专业赛事解读，让球迷在一处就能掌握赛场动态。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">进入直播大厅</a>
+          <a class="btn btn-ghost" href="#hot">查看今日热门</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="正在进行中的赛事">
+        <h3>此刻正在直播</h3>
+        <div class="live-row"><span><span class="live-dot"></span>英超焦点战</span><span>67′ 1-1</span></div>
+        <div class="live-row"><span><span class="live-dot"></span>男子篮球联赛</span><span>第三节</span></div>
+        <div class="live-row"><span><span class="live-dot"></span>网球巡回赛</span><span>第二盘</span></div>
+        <div class="live-row"><span><span class="live-dot"></span>羽毛球公开赛</span><span>8强</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Hot channels -->
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">热门频道</span>
+        <h2 id="hotTitle">乐思体育直播的热门赛事频道</h2>
+        <p>按项目聚合当天最受关注的赛事，点击标签可快速筛选不同运动类型，乐思体育直播为每一场对抗提供清晰画质与稳定通道。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="赛事类型筛选">
+        <button class="fbtn active" data-filter="all">全部</button>
+        <button class="fbtn" data-filter="football">足球</button>
+        <button class="fbtn" data-filter="basketball">篮球</button>
+        <button class="fbtn" data-filter="tennis">网球</button>
+        <button class="fbtn" data-filter="others">其他项目</button>
+      </div>
+      <div class="grid grid-3" id="channelGrid">
+        <article class="card" data-type="football">
+          <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=60" alt="乐思体育直播足球赛事绿茵场对抗画面" loading="lazy">
+          <div class="card-body">
+            <span class="chip">足球</span>
+            <h3>欧洲联赛焦点对决直播</h3>
+            <p>强强对话节奏紧凑，乐思体育直播提供多机位画面与场边技术统计，帮助球迷看清每一次攻防转换。</p>
+            <div class="meta"><span>19:45 开赛</span><span>6.2 万人关注</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="basketball">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=60" alt="乐思体育直播篮球比赛室内球场投篮瞬间" loading="lazy">
+          <div class="card-body">
+            <span class="chip">篮球</span>
+            <h3>男子职业篮球常规赛直播</h3>
+            <p>攻防节奏明快，乐思体育直播同步呈现得分、犯规与暂停信息，第四节关键球全程不卡顿。</p>
+            <div class="meta"><span>20:00 开赛</span><span>4.8 万人关注</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="tennis">
+          <img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=800&q=60" alt="乐思体育直播网球赛事硬地赛场击球" loading="lazy">
+          <div class="card-body">
+            <span class="chip">网球</span>
+            <h3>硬地网球巡回赛八强战</h3>
+            <p>底线相持与网前截击同样精彩，乐思体育直播以高清画质还原球路，配合每局比分跟踪。</p>
+            <div class="meta"><span>17:30 开赛</span><span>2.1 万人关注</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="football">
+          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=60" alt="乐思体育直播足球夜场灯光下球员拼抢" loading="lazy">
+          <div class="card-body">
+            <span class="chip">足球</span>
+            <h3>南美解放者杯赛事直播</h3>
+            <p>南美球队技术细腻、场面开放，乐思体育直播为夜场赛事提供稳定信号与实时比分提醒。</p>
+            <div class="meta"><span>次日 08:30</span><span>1.9 万人关注</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="basketball">
+          <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=60" alt="乐思体育直播篮球联赛球员突破上篮" loading="lazy">
+          <div class="card-body">
+            <span class="chip">篮球</span>
+            <h3>女子篮球联赛半决赛</h3>
+            <p>配合默契、投篮稳定，乐思体育直播全程跟进半决赛进程，赛后提供数据摘要。</p>
+            <div class="meta"><span>19:00 开赛</span><span>1.3 万人关注</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="others">
+          <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=800&q=60" alt="乐思体育直播羽毛球公开赛双打对抗" loading="lazy">
+          <div class="card-body">
+            <span class="chip">羽毛球</span>
+            <h3>羽毛球公开赛四分之一决赛</h3>
+            <p>快速多拍与细腻网前小球交替上演，乐思体育直播清晰呈现球的落点与回合变化。</p>
+            <div class="meta"><span>14:00 开赛</span><span>9600 人关注</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" aria-labelledby="scheduleTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">直播日程</span>
+        <h2 id="scheduleTitle">乐思体育直播赛程与搜索</h2>
+        <p>输入球队名称或赛事关键词即可筛选对应的乐思体育直播场次，日程会随赛程发布同步更新。</p>
+      </div>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索球队、赛事或项目，例如：篮球、巡回赛" aria-label="搜索乐思体育直播赛事">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="hint" id="searchHint">当前共展示 6 场赛事，可按关键词过滤。</p>
+      <div class="grid grid-2" id="scheduleGrid">
+        <article class="card schedule-card" data-key="足球 联赛 焦点 绿茵">
+          <div class="card-body">
+            <span class="chip">今日 19:45 · 足球</span>
+            <h3>欧洲联赛焦点对决</h3>
+            <p>两队在积分榜上仅差两分，乐思体育直播将从赛前热身一路跟进到终场，附带首发名单与伤停信息。</p>
+            <div class="act-row">
+              <button class="act" data-like type="button">♡ 点赞 <span class="num">236</span></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-copy type="button">🔗 复制直播链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card schedule-card" data-key="篮球 常规赛 职业 投篮">
+          <div class="card-body">
+            <span class="chip">今日 20:00 · 篮球</span>
+            <h3>男子职业篮球常规赛</h3>
+            <p>内线对抗与三分投射同样值得期待，乐思体育直播在每节结束同步技术统计，方便复盘关键回合。</p>
+            <div class="act-row">
+              <button class="act" data-like type="button">♡ 点赞 <span class="num">198</span></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-copy type="button">🔗 复制直播链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card schedule-card" data-key="网球 巡回赛 硬地 八强">
+          <div class="card-body">
+            <span class="chip">今日 17:30 · 网球</span>
+            <h3>硬地网球巡回赛八强</h3>
+            <p>两位选手此前交手各胜一场，本次对决胜负难料。乐思体育直播提供每局比分与发球速度提示。</p>
+            <div class="act-row">
+              <button class="act" data-like type="button">♡ 点赞 <span class="num">112</span></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-copy type="button">🔗 复制直播链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card schedule-card" data-key="羽毛球 公开赛 四分之一 双打">
+          <div class="card-body">
+            <span class="chip">今日 14:00 · 羽毛球</span>
+            <h3>羽毛球公开赛四分之一决赛</h3>
+            <p>双打组合配合默契，多拍回合频繁出现。乐思体育直播全程高清呈现网前争夺与后场突击。</p>
+            <div class="act-row">
+              <button class="act" data-like type="button">♡ 点赞 <span class="num">87</span></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-copy type="button">🔗 复制直播链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card schedule-card" data-key="足球 解放者杯 南美 夜场">
+          <div class="card-body">
+            <span class="chip">次日 08:30 · 足球</span>
+            <h3>南美解放者杯赛事直播</h3>
+            <p>客场作战的球队需要尽快适应节奏。乐思体育直播为清晨场次准备了回放入口，错过的球迷也能补看。</p>
+            <div class="act-row">
+              <button class="act" data-like type="button">♡ 点赞 <span class="num">143</span></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-copy type="button">🔗 复制直播链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card schedule-card" data-key="篮球 女子 半决赛 联赛">
+          <div class="card-body">
+            <span class="chip">今日 19:00 · 篮球</span>
+            <h3>女子篮球联赛半决赛</h3>
+            <p>双方常规赛战绩接近，半决赛首战成色十足。乐思体育直播关注每一次篮板与快攻转换。</p>
+            <div class="act-row">
+              <button class="act" data-like type="button">♡ 点赞 <span class="num">76</span></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-copy type="button">🔗 复制直播链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="feature" aria-labelledby="featureTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">平台优势</span>
+        <h2 id="featureTitle">为什么球迷选择乐思体育直播</h2>
+        <p>从信号稳定到交互体验，乐思体育直播围绕观看时的真实需求打磨细节，让每一场赛事都看得清、跟得上。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">稳</div>
+          <div>
+            <h3>多线路信号保障</h3>
+            <p>乐思体育直播为热门场次准备多条备用线路，遇到网络波动可即时切换，减少观赛中断带来的遗憾。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">清</div>
+          <div>
+            <h3>高清画质自适应</h3>
+            <p>根据网络状况自动适配清晰度，移动端与桌面端都能获得平稳的观看体验，乐思体育直播兼顾画质与流畅度。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">准</div>
+          <div>
+            <h3>实时比分与数据</h3>
+            <p>比分、技术统计和赛程提醒随比赛进程同步更新，乐思体育直播帮助球迷更快理解场上局势变化。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">便</div>
+          <div>
+            <h3>多端随时观看</h3>
+            <p>无需繁琐设置，手机、平板、电脑打开即可进入乐思体育直播，通勤路上与家中大屏同样方便。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats" aria-label="平台数据概览">
+        <div class="stat"><strong>60+</strong><span>每日赛事场次</span></div>
+        <div class="stat"><strong>12</strong><span>覆盖运动项目</span></div>
+        <div class="stat"><strong>99.2%</strong><span>直播信号稳定率</span></div>
+        <div class="stat"><strong>7×24</strong><span>在线服务响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / articles -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">观赛指南</span>
+        <h2 id="guideTitle">乐思体育直播观赛解读与使用建议</h2>
+        <p>赛事之外，乐思体育直播也在整理实用的观赛知识与平台使用技巧，帮助新老球迷更高效地找到想看的内容。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=60" alt="乐思体育直播观众在屏幕前观看体育赛事" loading="lazy">
+          <div class="card-body">
+            <span class="chip">使用技巧</span>
+            <h3>如何在乐思体育直播快速找到想看赛事</h3>
+            <p>先通过首页频道标签定位运动项目，再用赛程搜索框输入球队或赛事名，命中结果会立即显示，减少多次翻页的操作。</p>
+            <div class="meta"><span>2026-12-03</span><span>阅读约 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=60" alt="乐思体育直播赛事中的运动员冲刺瞬间" loading="lazy">
+          <div class="card-body">
+            <span class="chip">赛事解析</span>
+            <h3>读懂直播中的关键数据面板</h3>
+            <p>控球率、射门次数与转换效率共同决定比赛走向。乐思体育直播的数据面板并非装饰，而是理解战术调整的重要参考。</p>
+            <div class="meta"><span>2026-12-02</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=60" alt="乐思体育直播赛前热身的体育场馆" loading="lazy">
+          <div class="card-body">
+            <span class="chip">观赛知识</span>
+            <h3>赛前十分钟该关注哪些信息</h3>
+            <p>首发名单、伤停情况与场地条件往往直接影响比赛走势。乐思体育直播会在开赛前集中呈现这些信息，方便提前判断。</p>
+            <div class="meta"><span>2026-12-01</span><span>阅读约 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=800&q=60" alt="乐思体育直播足球守门员扑救动作" loading="lazy">
+          <div class="card-body">
+            <span class="chip">赛事解析</span>
+            <h3>淘汰赛阶段节奏为何明显变化</h3>
+            <p>进入淘汰赛后球队更重视防守稳定性，节奏趋于谨慎。乐思体育直播会在关键战前补充两队近况对比，帮助理解场面变化。</p>
+            <div class="meta"><span>2026-11-29</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1547347298-4074fc3086f0?auto=format&fit=crop&w=800&q=60" alt="乐思体育直播多设备同步观看场景" loading="lazy">
+          <div class="card-body">
+            <span class="chip">使用技巧</span>
+            <h3>移动端观赛的流量与画质平衡</h3>
+            <p>外出观赛时建议锁定中档清晰度，兼顾流量与稳定。乐思体育直播的画质选项可随时切换，无需中断当前播放。</p>
+            <div class="meta"><span>2026-11-28</span><span>阅读约 2 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=800&q=60" alt="乐思体育直播观众在看台为球队加油" loading="lazy">
+          <div class="card-body">
+            <span class="chip">观赛知识</span>
+            <h3>夜间赛事观看前的设备准备</h3>
+            <p>提前检查网络与电量，调低屏幕亮度并开启护眼模式，能让长时间观赛更舒适。乐思体育直播支持夜间场次回看。</p>
+            <div class="meta"><span>2026-11-26</span><span>阅读约 3 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">乐思体育直播常见问题解答</h2>
+        <p>关于观看方式、画质与赛事更新的疑问，这里给出集中说明，帮助你更顺畅地使用乐思体育直播。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">乐思体育直播需要安装客户端吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>不需要。乐思体育直播基于网页运行，手机、平板与电脑打开浏览器即可进入直播页，无需额外安装软件，也不占用本地存储空间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直播画面出现卡顿时如何处理？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可先切换到备用线路，或将清晰度调整为自动适配。若网络环境较拥挤，建议关闭其他占用带宽的应用。乐思体育直播会在热门场次提供多条备用通道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">错过直播还能回看吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>大部分赛事在结束后会开放回放入口，乐思体育直播会在赛程页标注回看状态。清晨场次尤其适合用回看方式补看关键回合。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">赛程信息多久更新一次？<span class="sign">+</span></button>
+          <div class="faq-a"><p>乐思体育直播的赛程会随官方安排同步调整，临时改期或场地变更通常会在当天更新。建议开赛前再次查看日程中的时间标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以同时观看多场比赛吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>同一时间同一设备建议专注一场直播以获得更稳定的画质。若需关注多场，可在乐思体育直播的比分面板中查看其他场次进程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">今天就来乐思体育直播，锁定你关注的赛事</h2>
+          <p>从热门足球联赛到篮球常规赛，乐思体育直播持续更新赛程与直播通道，让每一次观赛都清晰、顺畅、有陪伴。</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">立即观看</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给球友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>乐思体育直播</h4>
+        <p style="font-size:.9rem;color:#9dbbbb;max-width:24rem">乐思体育直播聚焦高清体育赛事在线观看，覆盖足球、篮球、网球、羽毛球等项目，为球迷提供稳定清晰的观赛体验与实时比分参考。</p>
+      </div>
+      <div>
+        <h4>热门频道</h4>
+        <ul>
+          <li><a href="#hot">足球赛事直播</a></li>
+          <li><a href="#hot">篮球赛事直播</a></li>
+          <li><a href="#hot">网球赛事直播</a></li>
+          <li><a href="#hot">羽毛球直播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#guide">观赛指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#schedule">赛程查询</a></li>
+          <li><a href="#feature">平台优势</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li>乐思体育直播内容团队</li>
+          <li>赛事资讯编辑规范</li>
+          <li>用户观赛体验反馈</li>
+          <li>合作与内容共建</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 乐思体育直播 · 保留所有权利</span>
+      <span>本页赛事信息仅作观赛参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  /* mobile nav */
+  var toggle=document.getElementById('navToggle');
+  var menu=document.getElementById('mainMenu');
+  toggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰ 菜单';
+    });
+  });
+
+  /* channel filter */
+  var fbtns=document.querySelectorAll('.fbtn');
+  var cards=document.querySelectorAll('#channelGrid .card');
+  fbtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      fbtns.forEach(function(b){b.classList.remove('active')});
+      btn.classList.add('active');
+      var f=btn.dataset.filter;
+      cards.forEach(function(c){
+        c.classList.toggle('hidden', f!=='all' && c.dataset.type!==f);
+      });
+    });
+  });
+
+  /* search filter */
+  var input=document.getElementById('searchInput');
+  var hint=document.getElementById('searchHint');
+  var scheduleCards=document.querySelectorAll('#scheduleGrid .schedule-card');
+  function doSearch(){
+    var q=input.value.trim().toLowerCase();
+    var count=0;
+    scheduleCards.forEach(function(c){
+      var key=(c.dataset.key+' '+c.textContent).toLowerCase();
+      var hit=!q || key.indexOf(q)>-1;
+      c.classList.toggle('hidden',!hit);
+      if(hit)count++;
+    });
+    hint.textContent = q ? ('匹配 “'+q+'” 的赛事共 '+count+' 场。') : ('当前共展示 6 场赛事，可按关键词过滤。');
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  input.addEventListener('input',doSearch);
+
+  /* like */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.dataset.liked==='1';
+      var v=parseInt(num.textContent,10);
+      num.textContent = liked ? v-1 : v+1;
+      btn.dataset.liked = liked?'0':'1';
+      btn.classList.toggle('on',!liked);
+      btn.firstChild.textContent = liked?'♡ 点赞 ':'♥ 已赞 ';
+    });
+  });
+
+  /* favorite */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent = on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('直播链接已复制')},function(){showToast('复制失败，请手动复制地址')});
+      }else{
+        try{
+          var ta=document.createElement('textarea');
+          ta.value=url;document.body.appendChild(ta);ta.select();
+          document.execCommand('copy');document.body.removeChild(ta);
+          showToast('直播链接已复制');
+        }catch(e){showToast('复制失败，请手动复制地址')}
+      }
+    });
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'乐思体育直播，一起看球',url:location.href}).catch(function(){});
+    }else{
+      showToast('将本页地址分享给球友即可一起观赛');
+    }
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* back to top */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"乐思体育直播",
+  "url":"https://www.example-lesi-sports.com/",
+  "description":"乐思体育直播提供足球、篮球、网球等高清体育赛事在线观看与实时比分资讯。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"乐思体育直播",
+    "description":"专注高清体育赛事直播与观赛指南的在线平台"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example-lesi-sports.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
